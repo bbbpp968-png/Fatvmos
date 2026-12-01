@@ -1,0 +1,20 @@
+CARA MEMBANGUN APK FATVMOS DARI HP ANDROID
+
+Catatan: Ini menghasilkan APK debug untuk pengujian, bukan rilis produksi.
+Aplikasi tetap prototipe UI dan belum terhubung ke backend/cloud phone.
+
+1. Ekstrak FATVMOS_Android_Project.zip di HP.
+2. Buka https://github.com dan masuk/daftar akun.
+3. Buat repository baru bernama FATVMOS (Public atau Private).
+4. Upload ISI folder proyek hasil ekstrak ke repository, termasuk folder .github.
+   Pastikan file build-apk.yml berada di .github/workflows/build-apk.yml.
+5. Buka tab Actions pada repository.
+6. Pilih workflow "Build FATVMOS APK", lalu tekan Run workflow.
+7. Tunggu sampai proses selesai dengan tanda hijau.
+8. Buka hasil run, bagian Artifacts, unduh FATVMOS-debug-apk.zip.
+9. Ekstrak ZIP hasil build. Di dalamnya ada app-debug.apk.
+10. Tekan app-debug.apk untuk memasang. Jika Android meminta izin, izinkan instalasi
+    dari sumber tersebut hanya untuk file yang kamu percaya.
+
+Jika build gagal, kirim screenshot bagian error merah dari tab Actions.
+Jangan bagikan password, OTP, token, atau private key.
